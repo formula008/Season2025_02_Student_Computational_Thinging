@@ -1,0 +1,2 @@
+# Season2025_02_Student_Computational_Thinging
+학새용
